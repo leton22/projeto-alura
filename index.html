@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gerador de senhas seguras e aleatórias com personalização avançada">
+    <title>Gerador de Senhas Seguras | Crie senhas fortes instantaneamente</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="unlock.svg" as="image">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header class="cabecalho" role="banner">
+        <div class="conteudo">
+            <div class="conteudo-titulo">
+                <div class="logo-container">
+                    <img src="unlock.svg" alt="" aria-hidden="true" class="logo" width="48" height="48">
+                    <h1 class="titulo-principal">Gerador de Senhas Seguras</h1>
+                </div>
+                <p class="titulo-secundario">Crie instantaneamente senhas aleatórias e seguras</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="principal" role="main">
+        <div class="conteudo">
+            <section class="senha-container" aria-labelledby="senha-label">
+                <h2 id="senha-label" class="visually-hidden">Sua senha gerada</h2>
+                <div class="conteudo-senha">
+                    <div class="campo-senha-container">
+                        <label for="campo-senha" class="visually-hidden">Senha gerada</label>
+                        <input type="text" id="campo-senha" class="campo-senha" readonly 
+                               aria-describedby="senha-forca-info">
+                        <button id="copiar-senha" class="botao-copiar" aria-label="Copiar senha">
+                            <span class="icone-copiar" aria-hidden="true">⎘</span>
+                        </button>
+                    </div>
+                    <div id="senha-forca-info" class="senha-forca-info" aria-live="polite"></div>
+                </div>
+            </section>
+
+            <section class="parametro" aria-labelledby="parametros-titulo">
+                <h2 id="parametros-titulo" class="parametro-titulo">Personalize sua senha</h2>
+                
+                <div class="parametro-coluna__senha">
+                    <!-- Controle de Tamanho -->
+                    <div class="parametro-senha">
+                        <h3 id="tamanho-titulo" class="parametro-senha__titulo">Número de caracteres</h3>
+                        <div class="parametro-senha-botoes">
+                            <button id="diminuir-tamanho" class="parametro-senha__botao" aria-label="Reduzir tamanho">
+                                <span aria-hidden="true">−</span>
+                            </button>
+                            <p id="tamanho-valor" class="parametro-senha__texto" aria-live="polite">12</p>
+                            <button id="aumentar-tamanho" class="parametro-senha__botao" aria-label="Aumentar tamanho">
+                                <span aria-hidden="true">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tipos de Caracteres -->
+                    <div class="parametro-senha">
+                        <h3 id="caracteres-titulo" class="parametro-senha__titulo">Tipos de caracteres</h3>
+                        <fieldset class="parametro-senha-checkbox-group">
+                            <legend class="visually-hidden">Selecione os tipos de caracteres para incluir na senha</legend>
+                            
+                            <div class="parametro-senha-checkbox">
+                                <input type="checkbox" id="maiusculo" name="maiusculo" class="checkbox" checked>
+                                <label for="maiusculo">Letras maiúsculas (A-Z)</label>
+                            </div>
+                            
+                            <div class="parametro-senha-checkbox">
+                                <input type="checkbox" id="minusculo" name="minusculo" class="checkbox">
+                                <label for="minusculo">Letras minúsculas (a-z)</label>
+                            </div>
+                            
+                            <div class="parametro-senha-checkbox">
+                                <input type="checkbox" id="numero" name="numero" class="checkbox">
+                                <label for="numero">Números (0-9)</label>
+                            </div>
+                            
+                            <div class="parametro-senha-checkbox">
+                                <input type="checkbox" id="simbolo" name="simbolo" class="checkbox">
+                                <label for="simbolo">Símbolos (!@#$% etc.)</label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <!-- Força da Senha -->
+                    <div class="parametro-senha">
+                        <h3 id="forca-titulo" class="parametro-senha__titulo">Força da senha</h3>
+                        <div class="barra-container" aria-labelledby="forca-titulo">
+                            <div class="barra">
+                                <div class="forca fraca" role="meter" 
+                                     aria-valuemin="0" 
+                                     aria-valuemax="100" 
+                                     aria-valuenow="25"
+                                     aria-label="Força da senha: fraca"></div>
+                            </div>
+                            <div class="parametro-senha-textos">
+                                <span>Fraca</span>
+                                <span>Média</span>
+                                <span>Forte</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="rodape" role="contentinfo">
+        <div class="conteudo">
+            <p>© 2023 Gerador de Senhas Seguras. Todos os direitos reservados.</p>
+            <p class="dica-seguranca">Dica: Use um gerenciador de senhas para armazenar suas senhas com segurança.</p>
+        </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+</body>
+
+</html>
